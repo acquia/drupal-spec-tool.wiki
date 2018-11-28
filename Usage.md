@@ -24,6 +24,8 @@ If you have a working Behat setup (pro tip: [BLT](http://blt.readthedocs.io/en/l
 
 Next comes the implementation work itself. Two hidden columns, “Dev” and “QA”, are provided on each sheet to track progress. Un-hide these by clicking on the arrows in the column header on the right border of the “X” (status) column. The implementer can put their initials in the “Dev” column of each row as they complete the corresponding work. Later the reviewer can put their initials in the “QA” column as they verify each row.
 
+[[images/screen5.png]]
+
 Once the ticket has been accepted, return to the canonical version of the specification and mark the completed rows as such by changing their “X” (status) cells to “x” for “Implemented and done”. This is a good time to refresh any diagrams you’ve generated from the “Diagrams” sheet.
 
 ## Change Management
@@ -36,6 +38,8 @@ Specify additions to the content model just as in initial discovery, by adding n
 For each modification, change the “X” (status) cell to “c” for “Changed since implemented” and update the other cells as appropriate. Make it easier for the implementer to identify the change by calling it out in a note on the “X” cell, e.g., “Changed to required” or “Changed form widget”. You can also highlight the changed column using a text background color.
 
 To specify a removal, change the “X” (status) cell to “d” for “To be deleted”. (If you just delete the row from the sheet, there will be nothing to tell the implementer to make the change!)
+
+[[images/screen6.png]]
 
 When done specifying a round of changes, freeze the specification again. In case your content model is large, there’s a “To-do” [filter view](https://support.google.com/docs/answer/3540681?co=GENIE.Platform%3DDesktop&hl=en) that will temporarily restrict the display to only rows that still need to be implemented without affecting others’ view of the sheet. Other than that, the implementation process is identical. Rinse and repeat.
 
